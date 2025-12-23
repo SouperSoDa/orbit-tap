@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tap Orbit</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cookie Notice -->
+<div id="cookieNotice">
+  This site uses cookies for ads and analytics.
+  <button onclick="acceptCookies()">OK</button>
+</div>
+
+<!-- Top Ad -->
+<div class="ad">TOP AD</div>
+
+<h1>Tap Orbit</h1>
+<p>Score: <span id="score">0</span></p>
+
+<div id="circle"></div>
+
+<button id="rewardBtn">Watch Ad → +50</button>
+
+<!-- Bottom Ad -->
+<div class="ad">BOTTOM AD</div>
+
+<!-- Fullscreen Ad -->
+<div id="interstitial" style="display:none;">
+  <div class="ad-box">
+    <p>FULLSCREEN AD</p>
+    <button onclick="closeAd()">Continue</button>
+  </div>
+</div>
+
+<p>
+  <a href="privacy.html">Privacy Policy</a>
+</p>
+
+<!-- Sounds -->
+<audio id="tapSound" src="tap.mp3"></audio>
+<audio id="levelSound" src="levelup.mp3"></audio>
+
+<script src="game.js"></script>
+</body>
+</html>
